@@ -26,8 +26,9 @@ I'm open to QA Automation, SDET and QA Engineer roles, in New York or remote.
 
 ## Projects
 
-I'm currently developing new web and mobile apps. Some earlier work:
+A few things I've built:
 
+- [RizzyPrompts](https://rizzy-prompts.vercel.app): a full-stack Next.js app for sharing and voting on AI prompts
 - [Bronx Warriors](https://bronxwarriors.vercel.app/): a website for a youth football league, built as a volunteer
 - [InspireHub](https://github.com/mrizwan83/InspireHubBackend): a backend API in Java and Spring Boot
 - [3D portfolio](https://mrizwan-portfolio.vercel.app/): built with React and Three.js
