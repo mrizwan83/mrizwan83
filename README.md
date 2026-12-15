@@ -22,16 +22,18 @@ I'm open to QA Automation, SDET and QA Engineer roles, in New York or remote.
 
 - **Testing:** Playwright, API testing, mobile testing, GitHub Actions
 - **Languages:** TypeScript, JavaScript, Python, Java, Ruby, SQL
-- **Development:** React, Next.js, Node.js, Spring Boot, Ruby on Rails, PostgreSQL
+- **Development:** React, Next.js, Node.js, Spring Boot, Ruby on Rails, PostgreSQL, MongoDB, Docker
 
 ## Projects
 
-A few things I've built:
+- [FaceDiary](https://facediary-zry9.onrender.com) ([code](https://github.com/mrizwan83/FaceDiary)): a shared diary in React and Ruby on Rails, with Playwright, accessibility and permission tests
+- [AdventureScape](https://mrizwan83.github.io/adventurescape/) ([code](https://github.com/mrizwan83/adventurescape)): a browser game in TypeScript, with Playwright tests that play it from start to finish
+- [Crawl](https://crawl-qfz8.onrender.com) ([code](https://github.com/mrizwan83/crawl)): a team project for planning outings on a map, built with MongoDB, Express, React and Node
+- [RizzyPrompts](https://rizzy-prompts.vercel.app) ([code](https://github.com/mrizwan83/RizzyPrompts)): a Next.js app for sharing and voting on AI prompts
 
-- [RizzyPrompts](https://rizzy-prompts.vercel.app): a full-stack Next.js app for sharing and voting on AI prompts
-- [Bronx Warriors](https://bronxwarriors.vercel.app/): a website for a youth football league, built as a volunteer
-- [InspireHub](https://github.com/mrizwan83/InspireHubBackend): a backend API in Java and Spring Boot
-- [3D portfolio](https://mrizwan-portfolio.vercel.app/): built with React and Three.js
+FaceDiary and Crawl run on free hosting, so the first visit can take up to a minute to load.
+
+More: my [portfolio](https://mrizwan-portfolio.vercel.app), built with React and Three.js, and [Bronx Warriors](https://bronxwarriors.vercel.app), a volunteer site for a youth football league.
 
 ## Contact
 
